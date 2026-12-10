@@ -1,6 +1,6 @@
 # AIFFEL Campus Online Code Peer Review Templete
-- 코더 : 고길동
-- 리뷰어 : 강백호
+- 코더 : 김성훈
+- 리뷰어 : 김윤지
 
 
 # PRT(Peer Review Template)
@@ -10,7 +10,8 @@
 
         ![이미지 첨부](sample_image.png)
         ![이미지 첨부](b-275023-3.png)
-        ![이미지 첨부](b-27ㅇㄴㄹㄴㅇㄹㅇㄴㄹ5023-3.png)
+        ![이미지 첨부](<img width="240" height="200" alt="image" src="https://github.com/user-attachments/assets/a1a0d3a1-fe8a-445a-9fb1-3c312ad31af4" />
+)
 
     
 - [ ]  **2. 전체 코드에서 가장 핵심적이거나 가장 복잡하고 이해하기 어려운 부분에 작성된 
